@@ -1,0 +1,12 @@
+{
+  "name": "pedidos-micro-frontends",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix cardapio && npm install --prefix pedido && npm install --prefix container",
+    "dev": "concurrently -n cardapio,pedido,container \"npm run dev --prefix cardapio\" \"npm run dev --prefix pedido\" \"npm run dev --prefix container\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

@@ -1,0 +1,7 @@
+/*estilo base da página*/
+body {
+  margin: 0;
+  padding: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fde047;
+}
